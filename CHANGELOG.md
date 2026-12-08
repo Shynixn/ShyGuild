@@ -1,5 +1,13 @@
 # Changelog
 
+## Release 1.4.0
+
+### Changes
+
+* #11 Added support for Minecraft 26.4.x
+
+---
+
 ## Release 1.3.0
 
 ### Changes
